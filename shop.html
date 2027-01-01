@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상점 - 오리진피아</title>
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<nav class="topbar"><div><a class="logo" href="index.html">ORIGINPIA</a><a class="n" href="index.html">홈</a><a class="n" href="patchlist.html">소식</a><a class="n" href="jobs.html">직업</a><a class="n" href="skills.html">스킬</a><a class="n" href="stats.html">스텟</a><a class="n" href="equip.html">장비</a><a class="n" href="enhance.html">강화</a><a class="n" href="map.html">월드</a><a class="n" href="world.html">여정</a><a class="n on" href="shop.html">상점</a><a class="n" href="rule.html">규칙</a></div></nav>
+<main class="">
+
+
+    <header>
+        <h1>상점</h1>
+        
+    </header>
+
+    <div class="section">
+        <div style="margin-bottom: 20px">
+            <button class="skill-tag" onclick="showCategory('mineral')">광물</button>
+            <button class="skill-tag" onclick="showCategory('fish')">낚시</button>
+            <button class="skill-tag" onclick="showCategory('plant')">식물</button>
+            <button class="skill-tag" onclick="showCategory('byproduct')">부산물</button>
+            <button class="skill-tag" onclick="showCategory(&#39;buy&#39;)">구매</button>
+        </div>
+
+        <div id="content-area">
+            <h3>상점 안내</h3>
+            <p>위의 카테고리를 선택하여 품목을 확인하세요.</p>
+        </div>
+    </div>
+
+    <script>
+        function showCategory(category) {
+            const area = document.getElementById('content-area');
+            
+            // 데이터 정의 (이곳의 내용을 수정하여 상품을 추가하세요)
+            const data = {
+    'mineral': `<h3>광물 상점</h3>
+    <div class="tw"><table class="item-list" style="width:100%; border-collapse: collapse; font-size: 0.9em">
+        <thead>
+            <tr >
+                <th style="text-align: left">이름</th>
+                <th style="text-align: left">가격</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr ><td colspan="2"><strong>기본 광물</strong></td></tr>
+            <tr><td>석탄</td><td>120원</td></tr>
+            <tr><td>구리</td><td>180원</td></tr>
+            <tr><td>철</td><td>350원</td></tr>
+            <tr><td>금</td><td>650원</td></tr>
+            <tr><td>레드스톤</td><td>350원</td></tr>
+            <tr><td>청금석</td><td>400원</td></tr>
+            <tr><td>자수정</td><td>1,200원</td></tr>
+            <tr><td>다이아</td><td>4,500원</td></tr>
+            <tr><td>에메랄드</td><td>9,000원</td></tr>
+            <tr><td>흑요석</td><td>5,000원</td></tr>
+            <tr><td>종유석</td><td>400원</td></tr>
+            
+            <tr ><td colspan="2" style="padding-top: 15px"><strong>추가된 광물</strong></td></tr>
+            <tr><td>적동석</td><td>2,000원</td></tr>
+            <tr><td>페리도트</td><td>2,500원</td></tr>
+            <tr><td>로즈쿼츠</td><td>3,000원</td></tr>
+            <tr><td>헤마티아트</td><td>3,500원</td></tr>
+            <tr><td>아쿠아마린</td><td>10,000원</td></tr>
+            <tr><td>라리마</td><td>12,000원</td></tr>
+            <tr><td>프레나이트</td><td>14,000원</td></tr>
+            <tr><td>멜러카이트</td><td>16,000원</td></tr>
+            <tr><td>오닉스</td><td>52,000원</td></tr>
+            <tr><td>오팔</td><td>55,000원</td></tr>
+            <tr><td>남정석</td><td>58,000원</td></tr>
+            <tr><td>스페사르틴</td><td>61,000원</td></tr>
+            <tr><td>쿤자이트</td><td>64,000원</td></tr>
+            <tr><td>사파이어</td><td>252,000원</td></tr>
+            <tr><td>수길라이트</td><td>280,000원</td></tr>
+            <tr><td>댄버라이트</td><td>310,000원</td></tr>
+            <tr><td>레그란다이트</td><td>350,000원</td></tr>
+            <tr><td>투르말린</td><td>1,300,000원</td></tr>
+            <tr><td>퍼퓨라이트</td><td>1,500,000원</td></tr>
+        </tbody>
+    </table></div>`,
+    'fish': `<h3>낚시 상점</h3>
+    <div class="tw"><table class="item-list" style="width:100%; border-collapse: collapse; font-size: 0.9em">
+        <thead>
+            <tr >
+                <th style="text-align: left">이름</th>
+                <th style="text-align: left">가격</th>
+            </tr>
+        </thead>
+        <tbody>
+			<tr class="section-header"><td colspan="2">방랑종</td></tr>
+			<tr><td>개복치</td><td>1,500원</td></tr>
+			<tr><td>고등어</td><td>1,500원</td></tr>
+			<tr><td>그린 퍼치</td><td>2,500원</td></tr>
+			<tr><td>금붕어</td><td>1,500원</td></tr>
+			<tr><td>날치</td><td>1,500원</td></tr>
+			<tr><td>노란 열대어</td><td>2,500원</td></tr>
+			<tr><td>니모</td><td>1,500원</td></tr>
+			<tr><td>레드 베스</td><td>2,500원</td></tr>
+			<tr><td>레드 스내퍼</td><td>2,500원</td></tr>
+			<tr><td>레드 스트라이프</td><td>2,500원</td></tr>
+			<tr><td>무지개 옥돔</td><td>5,000원</td></tr>
+			<tr><td>복어</td><td>1,500원</td></tr>
+			<tr><td>분홍 날치</td><td>2,500원</td></tr>
+			<tr><td>붉은 옥돔</td><td>2,500원</td></tr>
+			<tr><td>붕어</td><td>1,500원</td></tr>
+			<tr><td>브라운 카프</td><td>2,500원</td></tr>
+			<tr><td>블랙 베스</td><td>2,500원</td></tr>
+			<tr><td>블랙 스니퍼</td><td>2,500원</td></tr>
+			<tr><td>블루 길</td><td>2,500원</td></tr>
+			<tr><td>송사리</td><td>1,500원</td></tr>
+			<tr><td>연어</td><td>1,500원</td></tr>
+			<tr><td>옐로 베스</td><td>2,500원</td></tr>
+			<tr><td>은빛 연어</td><td>2,500원</td></tr>
+			<tr><td>잉어</td><td>1,500원</td></tr>
+			<tr><td>주황 열대어</td><td>2,500원</td></tr>
+			<tr><td>줄돔</td><td>1,500원</td></tr>
+			<tr><td>청새치</td><td>1,500원</td></tr>
+			<tr><td>초록 베스</td><td>2,500원</td></tr>
+			<tr><td>크라운 피쉬</td><td>5,000원</td></tr>
+			<tr><td>퍼플 핀</td><td>2,500원</td></tr>
+			<tr><td>푸른 베스</td><td>2,500원</td></tr>
+			<tr><td>푸른 열대어</td><td>2,500원</td></tr>
+			<tr><td>푸른 옥돔</td><td>2,500원</td></tr>
+			<tr><td>화이트 마린</td><td>2,500원</td></tr>
+			<tr><td>흑돔</td><td>2,500원</td></tr>
+
+			<tr class="section-header"><td colspan="2" style="padding-top: 15px">희소종</td></tr>
+			<tr><td>가오리</td><td>25,000원</td></tr>
+			<tr><td>가재</td><td>15,000원</td></tr>
+			<tr><td>꼼장어</td><td>25,000원</td></tr>
+			<tr><td>돌고래</td><td>25,000원</td></tr>
+			<tr><td>문어</td><td>25,000원</td></tr>
+			<tr><td>바다 거북</td><td>25,000원</td></tr>
+			<tr><td>바다 뱀</td><td>25,000원</td></tr>
+			<tr><td>바다 악어</td><td>25,000원</td></tr>
+			<tr><td>불가사리</td><td>15,000원</td></tr>
+			<tr><td>블러드 옥토퍼스</td><td>25,000원</td></tr>
+			<tr><td>블루 옥토퍼스</td><td>25,000원</td></tr>
+			<tr><td>블룹 피쉬</td><td>25,000원</td></tr>
+			<tr><td>새우</td><td>15,000원</td></tr>
+			<tr><td>성게</td><td>15,000원</td></tr>
+			<tr><td>소라 게</td><td>15,000원</td></tr>
+			<tr><td>장어</td><td>25,000원</td></tr>
+			<tr><td>조개</td><td>15,000원</td></tr>
+			<tr><td>진주 조개</td><td>15,000원</td></tr>
+			<tr><td>초롱아귀</td><td>25,000원</td></tr>
+			<tr><td>코랄 워커</td><td>25,000원</td></tr>
+			<tr><td>투구 게</td><td>15,000원</td></tr>
+			<tr><td>해마</td><td>25,000원</td></tr>
+			<tr><td>해파리</td><td>25,000원</td></tr>
+			<tr><td>홍게</td><td>15,000원</td></tr>
+			<tr><td>흑게</td><td>15,000원</td></tr>
+
+			<tr class="section-header"><td colspan="2" style="padding-top: 15px">포식종</td></tr>
+			<tr><td>가든 피쉬</td><td>250,000원</td></tr>
+			<tr><td>고래상어</td><td>250,000원</td></tr>
+			<tr><td>대왕오징어</td><td>250,000원</td></tr>
+			<tr><td>맹독 오징어</td><td>150,000원</td></tr>
+			<tr><td>바이러스 복어</td><td>150,000원</td></tr>
+			<tr><td>백상아리</td><td>150,000원</td></tr>
+			<tr><td>범고래</td><td>250,000원</td></tr>
+			<tr><td>블랙 샤크</td><td>150,000원</td></tr>
+			<tr><td>블루 웨일</td><td>250,000원</td></tr>
+			<tr><td>심해 톱 상어</td><td>250,000원</td></tr>
+			<tr><td>심해 해파리</td><td>150,000원</td></tr>
+			<tr><td>심해 상어</td><td>250,000원</td></tr>
+			<tr><td>아일랜드 웨일</td><td>250,000원</td></tr>
+			<tr><td>오로라 초롱아귀</td><td>250,000원</td></tr>
+			<tr><td>오로라 해파리</td><td>250,000원</td></tr>
+			<tr><td>유령 초롱아귀</td><td>250,000원</td></tr>
+			<tr><td>유령 고래</td><td>250,000원</td></tr>
+			<tr><td>전기 뱀장어</td><td>150,000원</td></tr>
+			<tr><td>전기복어</td><td>150,000원</td></tr>
+			<tr><td>청상아리</td><td>150,000원</td></tr>
+			<tr><td>코발트 샤크</td><td>150,000원</td></tr>
+			<tr><td>프로스트 샤크</td><td>250,000원</td></tr>
+			<tr><td>프로스트 웨일</td><td>250,000원</td></tr>
+			<tr><td>향유고래</td><td>250,000원</td></tr>
+			<tr><td>혹동고래</td><td>250,000원</td></tr>
+
+			<tr class="section-header"><td colspan="2" style="padding-top: 15px">환상종</td></tr>
+			<tr><td>고대 해마</td><td>1,500,000원</td></tr>
+			<tr><td>공허 해룡</td><td>2,500,000원</td></tr>
+			<tr><td>라바 크랩</td><td>1,500,000원</td></tr>
+			<tr><td>라바 윙</td><td>2,500,000원</td></tr>
+			<tr><td>별빛 가오리</td><td>2,500,000원</td></tr>
+			<tr><td>실러캔스</td><td>1,500,000원</td></tr>
+			<tr><td>씨 서펜트</td><td>2,500,000원</td></tr>
+			<tr><td>오로라 스타피쉬</td><td>1,500,000원</td></tr>
+			<tr><td>은하수 물고기</td><td>2,500,000원</td></tr>
+			<tr><td>철갑 서펜트</td><td>2,500,000원</td></tr>
+
+			<tr class="section-header"><td colspan="2" style="padding-top: 15px">지배종</td></tr>
+			<tr><td>고대 에메랄드 거북</td><td>5,000,000원</td></tr>
+			<tr><td>메갈로돈</td><td>5,000,000원</td></tr>
+			<tr><td>모비딕</td><td>5,000,000원</td></tr>
+			<tr><td>유령 해룡</td><td>5,000,000원</td></tr>
+			<tr><td>히드라</td><td>5,000,000원</td></tr>
+		</tbody>
+    </table></div>`, 
+    'plant': `<h3>식물 상점</h3>
+    <div class="tw"><table class="item-list" style="width:100%; border-collapse: collapse; font-size: 0.9em">
+        <thead>
+            <tr >
+                <th style="text-align: left">이름</th>
+                <th style="text-align: left">가격</th>
+            </tr>
+        </thead>
+        <tbody>
+<tr><td>씨앗</td><td>70원</td></tr>
+            <tr class="section-header"><td colspan="2">기본 식물</td></tr>
+            <tr><td>당근</td><td>700원</td></tr>
+            <tr><td>감자</td><td>700원</td></tr>
+            <tr><td>독감자</td><td>3,500원</td></tr>
+            <tr><td>밀</td><td>1,540원</td></tr>
+            <tr><td>수박</td><td>910원</td></tr>
+            <tr><td>호박</td><td>2,030원</td></tr>
+            <tr><td>사탕수수</td><td>490원</td></tr>
+            
+            <tr class="section-header"><td colspan="2" style="padding-top: 15px">추가 식물</td></tr>
+            <tr><td>산들쪽잎</td><td>250원</td></tr>
+            <tr><td>태양변단</td><td>300원</td></tr>
+            <tr><td>물망초이끼</td><td>350원</td></tr>
+            <tr><td>연노을꽃</td><td>400원</td></tr>
+            <tr><td>방울꽃</td><td>450원</td></tr>
+            <tr><td>골든듀</td><td>1,000원</td></tr>
+            <tr><td>노을덩굴</td><td>1,500원</td></tr>
+            <tr><td>물결초</td><td>2,000원</td></tr>
+            <tr><td>무지개초</td><td>2,500원</td></tr>
+            <tr><td>위스퍼우드</td><td>3,500원</td></tr>
+            <tr><td>설초</td><td>4,000원</td></tr>
+            <tr><td>그림자넝쿨</td><td>10,000원</td></tr>
+            <tr><td>라이프비드</td><td>12,000원</td></tr>
+            <tr><td>미스틱핑거</td><td>14,000원</td></tr>
+            <tr><td>바이올렛세이드</td><td>16,000원</td></tr>
+            <tr><td>불타는잎사귀</td><td>18,000원</td></tr>
+            <tr><td>아쿠아로터스</td><td>20,000원</td></tr>
+            <tr><td>실버판톰</td><td>30,000원</td></tr>
+            <tr><td>라바캡</td><td>85,000원</td></tr>
+            <tr><td>블러드벨럿</td><td>89,000원</td></tr>
+            <tr><td>소울랜턴</td><td>93,000원</td></tr>
+            <tr><td>솔라리스블룸</td><td>96,000원</td></tr>
+            <tr><td>정령이깃든뿌리</td><td>104,000원</td></tr>
+            <tr><td>청염의수련</td><td>110,000원</td></tr>
+            <tr><td>에테르릴리</td><td>125,000원</td></tr>
+            <tr><td>만드라고라</td><td>800,000원</td></tr>
+            <tr><td>셀레네크레센트</td><td>820,000원</td></tr>
+            <tr><td>어비스로즈</td><td>840,000원</td></tr>
+            <tr><td>엘더루트</td><td>850,000원</td></tr>
+            <tr><td>헬바이트</td><td>880,000원</td></tr>
+            <tr><td>흑련화</td><td>900,000원</td></tr>
+            <tr><td>프로스트앰플</td><td>1,000,000원</td></tr>
+        </tbody>
+    </table></div>`,
+    
+    'buy': `<h3>구매 상점</h3><table class="item-list"><thead><tr><th>이름</th><th>가격</th></tr></thead><tbody><tr><td>일반 등급 무기</td><td>50,000원</td></tr><tr><td>포션 10%</td><td>30,000원</td></tr><tr><td>포션 20%</td><td>75,000원</td></tr><tr><td>포션 30%</td><td>135,000원</td></tr><tr><td>포션 50%</td><td>300,000원</td></tr><tr><td>포션 60%</td><td>450,000원</td></tr></tbody></table>`,
+    'byproduct': `<h3>부산물 상점</h3><table class="item-list"><thead><tr><th>이름</th><th>가격</th></tr></thead><tbody><tr><td>토끼</td><td>1,200원</td></tr><tr><td>닭</td><td>1,000원</td></tr><tr><td>돼지</td><td>1,500원</td></tr><tr><td>소</td><td>2,500원</td></tr><tr><td>양</td><td>1,300원</td></tr><tr><td>가죽</td><td>1,200원</td></tr><tr><td>토끼가죽</td><td>5,000원</td></tr><tr><td>토끼발</td><td>5,000원</td></tr><tr><td>깃털</td><td>500원</td></tr><tr><td>썩은 살점</td><td>400원</td></tr><tr><td>뼈</td><td>800원</td></tr><tr><td>실</td><td>900원</td></tr><tr><td>거미 눈</td><td>1,500원</td></tr><tr><td>화약</td><td>2,000원</td></tr><tr><td>먹물</td><td>2,500원</td></tr><tr><td>발광 먹물</td><td>4,500원</td></tr><tr><td>아르마딜로 인갑</td><td>12,000원</td></tr><tr><td>화살</td><td>400원</td></tr><tr><td>엔더진주</td><td>15,000원</td></tr><tr><td>양털</td><td>1,000원</td></tr></tbody></table>`
+};
+
+            area.innerHTML = data[category];
+        }
+    </script>
+
+</main>
+<footer>오리진피아 · Minecraft Custom RPG</footer>
+</body>
+</html>
