@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오리진피아 - 지도 및 전이석</title>
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<nav class="topbar"><div><a class="logo" href="index.html">ORIGINPIA</a><a class="n" href="index.html">홈</a><a class="n" href="patchlist.html">소식</a><a class="n" href="jobs.html">직업</a><a class="n" href="skills.html">스킬</a><a class="n" href="stats.html">스텟</a><a class="n" href="equip.html">장비</a><a class="n" href="enhance.html">강화</a><a class="n on" href="map.html">월드</a><a class="n" href="world.html">여정</a><a class="n" href="shop.html">상점</a><a class="n" href="rule.html">규칙</a></div></nav>
+<main class="">
+
+
+    <h1>맵 및 이동 시스템</h1>
+
+    <!-- 월드 맵 섹션 -->
+    <div class="content-box">
+        <h2>1. 월드 (Wolrd)</h2>
+        <p>오리진피아는 다음과 같은 다양한 월드로 구성되어 있습니다.</p>
+        <ul>
+            <li><strong>메인 월드 :</strong> 오리진피아의 중심이 되는 월드입니다.</li>
+            <li><strong>PVP 월드 (10Lv 이상) :</strong> 운영자에 의해 랜덤하게 진행되는 배틀로얄로, 1명이 생존할 때까지 전투가 이어지며 승리 시 <strong>매우 좋은 보상</strong>을 획득할 수 있습니다.</li>
+            <li><strong>레이드 월드 (100Lv 이상) :</strong> 강력한 <strong>레이드 보스</strong>를 토벌하기 위한 전용 월드입니다.</li>
+            <li><strong>야생 월드 :</strong>
+                <ul>
+                    <li><strong>야생 1 월드 :</strong> 필요에 의해 초기화가 진행될 수 있는 월드입니다.</li>
+                    <li><strong>야생 2 월드 :</strong> 몬스터가 등장하지 않아 초보자에게 적합하며, 길드성은 오직 이 월드에만 건축 가능합니다.</li>
+                </ul>
+            </li>
+        </ul>
+        <p>메인 월드의 지도는 다음과 같습니다.</p>
+        <button class="tab-button" onclick="toggleMap()">지도 보기/숨기기</button>
+        <div id="map-container">
+            <img src="map_image.png" alt="오리진피아 메인 월드맵">
+        </div>
+		<p> - 흰색으로 표시된 부분이 주로 몬스터를 사냥하는 영역입니다</p>
+		<p> - 그 외의 곳은 탐험해보시길 바랍니다</p>
+    </div>
+
+    <!-- 전이석 섹션 -->
+    <div class="content-box">
+        <h2>2. 전이석 (Teleport Stone)</h2>
+        <p>월드 곳곳에 배치된 <strong>이동 장치</strong>입니다. 등록된 전이석을 통해 원하는 위치로 빠르게 이동할 수 있습니다.</p>
+        <ul>
+            <li><strong>발견 및 등록:</strong> 탐험 중 발견한 전이석을 <strong>우클릭</strong>하면 해당 위치가 목록에 등록됩니다.</li>
+            <li><strong>빠른 이동 :</strong> 게임 내 <strong>메뉴창</strong>을 열어 등록된 전이석 중 원하는 곳으로 즉시 이동하세요.</li>
+        </ul>
+    </div>
+
+    <script>
+        function toggleMap() {
+            var container = document.getElementById("map-container");
+            if (container.style.display === "none" || container.style.display === "") {
+                container.style.display = "block";
+            } else {
+                container.style.display = "none";
+            }
+        }
+    </script>
+
+    <a href="index.html" class="back-link">← 메인으로 돌아가기</a>
+
+</main>
+<footer>오리진피아 · Minecraft Custom RPG</footer>
+</body>
+</html>
