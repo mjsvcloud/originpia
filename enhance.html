@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강화 및 시스템 상세 - 오리진피아</title>
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<nav class="topbar"><div><a class="logo" href="index.html">ORIGINPIA</a><a class="n" href="index.html">홈</a><a class="n" href="patchlist.html">소식</a><a class="n" href="jobs.html">직업</a><a class="n" href="skills.html">스킬</a><a class="n" href="stats.html">스텟</a><a class="n" href="equip.html">장비</a><a class="n on" href="enhance.html">강화</a><a class="n" href="map.html">월드</a><a class="n" href="world.html">여정</a><a class="n" href="shop.html">상점</a><a class="n" href="rule.html">규칙</a></div></nav>
+<main class="">
+
+
+    <h1>강화 시스템</h1>
+
+    <!-- 1. 강화 섹션 -->
+    <div class="content-box">
+<h2>1. 강화 (Upgrade)</h2>
+<p>두란에게서 강화석으로 옵션을 올리거나 새로 부여합니다. 성공하면 도달한 강화 단계에 따라 정해진 수치가 오릅니다. 최대 99강입니다.</p>
+<ul><li><strong>성공 확률:</strong> (100 - 현재 강화 단계)%. 스타캐치 성공 시 +5%, 길드 강화소와 강화꾼 칭호 보너스가 추가됩니다.</li>
+<li><strong>실패:</strong> 장비는 그대로이고 강화석만 사라집니다.</li>
+<li><strong>강화석 개수:</strong> 현재 0~10강은 1개, 11~20강은 2개처럼 10강마다 1개씩 늘어납니다(91~98강은 10개).</li></ul>
+<div class="tw"><table><thead><tr><th>도달 단계</th><th>공격력</th><th>체력</th><th>방어력</th><th>체력흡수</th><th>치명타확률</th><th>이동속도</th></tr></thead><tbody><tr><td>1~50강</td><td>+10</td><td>+70</td><td>+2</td><td>+1</td><td>+0.2</td><td>+3</td></tr><tr><td>51~60강</td><td>+19</td><td>+70</td><td>+2</td><td>+2</td><td>+0.4</td><td>+4</td></tr><tr><td>61~70강</td><td>+30</td><td>+75</td><td>+4</td><td>+3</td><td>+0.6</td><td>+5</td></tr><tr><td>71~80강</td><td>+47</td><td>+90</td><td>+6</td><td>+4</td><td>+0.9</td><td>+6</td></tr><tr><td>81~90강</td><td>+76</td><td>+115</td><td>+9</td><td>+6</td><td>+1.4</td><td>+8</td></tr><tr><td>91강</td><td>+169</td><td>+278</td><td>+11</td><td>+6</td><td>+2.1</td><td>+13</td></tr><tr><td>92강</td><td>+178</td><td>+292</td><td>+12</td><td>+7</td><td>+2.2</td><td>+13</td></tr><tr><td>93강</td><td>+186</td><td>+306</td><td>+13</td><td>+8</td><td>+2.3</td><td>+13</td></tr><tr><td>94강</td><td>+195</td><td>+319</td><td>+14</td><td>+9</td><td>+2.4</td><td>+13</td></tr><tr><td>95강</td><td>+203</td><td>+333</td><td>+15</td><td>+10</td><td>+2.6</td><td>+13</td></tr><tr><td>96강</td><td>+212</td><td>+347</td><td>+16</td><td>+11</td><td>+2.7</td><td>+13</td></tr><tr><td>97강</td><td>+220</td><td>+361</td><td>+17</td><td>+13</td><td>+2.8</td><td>+13</td></tr><tr><td>98강</td><td>+229</td><td>+375</td><td>+19</td><td>+16</td><td>+2.9</td><td>+13</td></tr><tr><td>99강</td><td>+238</td><td>+389</td><td>+23</td><td>+20</td><td>+3</td><td>+16</td></tr></tbody></table></div>
+</div>
+
+    <!-- 2. 인첸트 섹션 -->
+    <div class="content-box">
+        <h2>2. 인첸트 (Enchant)</h2>
+        <p>삽, 곡괭이, 도끼 전용 시스템입니다.</p>
+        <ul>
+            <li><strong>범위:</strong> 효율(0~5), 행운(0~3), 내구성(0~3) 랜덤 부여</li>
+            <li><strong>확률:</strong> 성공(48%), 유지(48%), 초기화(4%)</li>
+        </ul>
+    </div>
+
+    <!-- 3. 내구도 복구 섹션 -->
+    <div class="content-box">
+        <h2>3. 내구도 복구 (Repair)</h2>
+        <ul>
+            <li>내구도 복구 주문서 사용 시 33% 확률로 수리</li>
+            <li>무기와 방어구는 내구도가 없으며, 야생 도구에만 적용</li>
+        </ul>
+    </div>
+
+    <!-- 4. 속성석 섹션 -->
+    <div class="content-box">
+        <h2>4. 속성석 (Elemental)</h2>
+        <div class="tw"><table>
+            <thead>
+                <tr><th>속성</th><th>효과</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>불</strong></td><td>공격 시 4% 확률로 대상 하나 당 1초마다 최대체력 1% 데미지(3회)</td></tr>
+                <tr><td><strong>물</strong></td><td>피격 시 1% 확률로 최대체력 20% 회복</td></tr>
+                <tr><td><strong>바람</strong></td><td>공격 시 4% 확률로 데미지 50% 추가</td></tr>
+                <tr><td><strong>땅</strong></td><td>공격 시 4% 확률로 1초간 스턴</td></tr>
+                <tr><td><strong>빛</strong></td><td>피격 시 1% 확률로 1.5초간 무적</td></tr>
+                <tr><td><strong>어둠</strong></td><td>공격 시 4% 확률로 3초간 방어력 0</td></tr>
+            </tbody>
+        </table></div>
+    </div>
+
+    <a href="index.html" class="back-link">← 메인으로 돌아가기</a>
+
+</main>
+<footer>오리진피아 · Minecraft Custom RPG</footer>
+</body>
+</html>
